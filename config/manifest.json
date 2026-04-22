@@ -1,0 +1,70 @@
+{
+  "slug": "executive-self-serve-analytics-copilot",
+  "title": "Executive Self-Serve Analytics Copilot",
+  "industry": "business intelligence",
+  "problem": "Business leaders need faster paths from questions to trustworthy analysis without depending on ad hoc dashboard requests.",
+  "audience": "business intelligence",
+  "upstream": "microsoft/data-formulator",
+  "upstream_url": "https://github.com/microsoft/data-formulator",
+  "upstream_description": "\ud83e\ude84 Create rich visualizations with AI ",
+  "upstream_stars": 15229,
+  "upstream_updated_at": "2026-04-22T11:23:01Z",
+  "theme": {
+    "bg": "#10070a",
+    "surface": "#1b1116",
+    "ink": "#fff2ec",
+    "muted": "#c7a49b",
+    "accent": "#ff8b61",
+    "accent2": "#ffd166"
+  },
+  "scene": "glass-atlas",
+  "kpis": [
+    {
+      "label": "Upstream maturity",
+      "value": "15229",
+      "note": "GitHub stars on the source project"
+    },
+    {
+      "label": "Open issue signals",
+      "value": "3",
+      "note": "Sampled open issues informing this derivative"
+    },
+    {
+      "label": "Open PR signals",
+      "value": "3",
+      "note": "Sampled pull requests informing likely improvements"
+    }
+  ],
+  "signals": [
+    {
+      "name": "Operator fit",
+      "status": "strong",
+      "detail": "Business leaders need faster paths from questions to trustworthy analysis without depending on ad hoc dashboard requests."
+    },
+    {
+      "name": "Source maturity",
+      "status": "strong",
+      "detail": "\ud83e\ude84 Create rich visualizations with AI "
+    },
+    {
+      "name": "Delivery posture",
+      "status": "ready",
+      "detail": "FastAPI app, Docker, CI, and GitHub Pages landing page generated"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Source review",
+      "body": "This repo is based on a live upstream with current issue and pull request activity, not a stale example."
+    },
+    {
+      "title": "Meaningful workflow",
+      "body": "The interface is framed around a real operator and decision point rather than a generic model demo."
+    },
+    {
+      "title": "Production path",
+      "body": "Containerization, CI, smoke tests, and GitHub Pages support are included from the start."
+    }
+  ],
+  "pages_url": "https://r-behera.github.io/executive-self-serve-analytics-copilot/"
+}

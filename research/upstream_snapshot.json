@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "\ud83e\ude84 Create rich visualizations with AI ",
+    "nameWithOwner": "microsoft/data-formulator",
+    "stargazerCount": 15229,
+    "updatedAt": "2026-04-22T11:23:01Z",
+    "url": "https://github.com/microsoft/data-formulator"
+  },
+  "issues": [
+    {
+      "number": 265,
+      "title": "bug:Frontend: No unified API error handling \u2014 blank UI when backend is unavailable",
+      "url": "https://github.com/microsoft/data-formulator/issues/265"
+    },
+    {
+      "number": 259,
+      "title": "\u6709\u6c49\u5316\u5305\u5417\uff1f",
+      "url": "https://github.com/microsoft/data-formulator/issues/259"
+    },
+    {
+      "number": 254,
+      "title": "Question about v0.7.0 release timeline and contributing guidelines",
+      "url": "https://github.com/microsoft/data-formulator/issues/254"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 304,
+      "title": "Bump python-dotenv from 1.2.1 to 1.2.2",
+      "url": "https://github.com/microsoft/data-formulator/pull/304"
+    },
+    {
+      "number": 303,
+      "title": "Bump nbconvert from 7.17.0 to 7.17.1",
+      "url": "https://github.com/microsoft/data-formulator/pull/303"
+    },
+    {
+      "number": 299,
+      "title": "Bump dompurify from 3.3.0 to 3.4.0",
+      "url": "https://github.com/microsoft/data-formulator/pull/299"
+    }
+  ]
+}
